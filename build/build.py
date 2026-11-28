@@ -778,7 +778,7 @@ def p_index(lang, r):
 </section>
 
 <section class="sec--s"><div class="wrap">
-  <div class="banner rv">{img("thoddoo-aerial", "Thoddoo island", "100vw")}
+  <div class="banner rv">{img("thoddoo-palm-path", "Palm-lined path on Thoddoo" if lang == "en" else "Пальмовая тропа на Тодду", "100vw")}
     <div class="banner__in on-dark">{label(T["th_label"], "04")}<h2>{T["th_title"]}</h2><p>{TH["p"][0]}</p><div class="facts">{facts}</div>{arrow_link(T["th_more"], href(lang, "thoddoo", r))}</div>
   </div>
 </div></section>
