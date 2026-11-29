@@ -361,7 +361,13 @@ def cta(lang, r, image="sunset-sea"):
 def page_hero(lang, r, image, eyebrow, title, lead, page, full=False):
     U = UI[lang]
     alt = re.sub("<[^>]+>", "", title) + (" — Thoddoo, Maldives" if lang == "en" else " — Тодду, Мальдивы")
-    return f'''<section class="phero phero--{page}{" phero--full" if full else ""}">{img(image, alt, "100vw", eager=True)}<div class="hero__shade"></div>
+    pic = img(image, alt, "100vw", eager=True)
+    if os.path.exists(os.path.join(IMG, f"{image}-wide.webp")):
+        # desktop gets a wider, less-cropped version of the photo; mobile keeps the original
+        ww, wh = size(f"{image}-wide.webp")
+        pic = (f'<picture><source media="(min-width:861px)" srcset="{{R}}assets/img/{image}-wide.webp" width="{ww}" height="{wh}">'
+               f'{pic}</picture>')
+    return f'''<section class="phero phero--{page}{" phero--full" if full else ""}">{pic}<div class="hero__shade"></div>
   <div class="wrap on-dark"><div><ol class="crumbs"><li><a href="{href(lang, "index", r)}">{U["breadcrumb_home"]}</a></li><li>{U["nav"][page]}</li></ol>
     <h1>{title}</h1></div><div>{label(eyebrow)}{lead if lead.startswith("<ul") else f'<p class="lead" style="margin-top:14px">{lead}</p>'}</div></div>
 </section>'''

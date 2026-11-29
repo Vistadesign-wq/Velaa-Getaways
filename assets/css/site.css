@@ -201,7 +201,7 @@ p{color:var(--mute)}
 
 /* Page hero */
 .phero{position:relative;min-height:clamp(520px,82vh,760px);color:#fff;display:flex;align-items:flex-end;background:var(--ink-3);overflow:hidden}
-.phero > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:kb 14s linear forwards}
+.phero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:kb 14s linear forwards}
 .phero .hero__shade{background:linear-gradient(180deg,rgba(6,22,28,.6),rgba(6,22,28,0) 35%,rgba(6,22,28,.82))}
 .phero .wrap{position:relative;z-index:2;padding-top:170px;padding-bottom:clamp(56px,8vw,96px);display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end}
 .phero h1{font-size:clamp(2.8rem,6.6vw,5.6rem);margin:18px 0 0}
@@ -216,7 +216,7 @@ p{color:var(--mute)}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
 .img-rv{clip-path:inset(12% 12% 12% 12% round 24px);transition:clip-path 1.4s var(--ease)}
 .img-rv.in{clip-path:inset(0 0 0 0 round var(--r-lg))}
-@media (prefers-reduced-motion:reduce){.rv,.img-rv{opacity:1;transform:none;clip-path:none}.hero__slides figure.on img,.phero > img{animation:none}}
+@media (prefers-reduced-motion:reduce){.rv,.img-rv{opacity:1;transform:none;clip-path:none}.hero__slides figure.on img,.phero img{animation:none}}
 
 /* ---------- Intro (home) ---------- */
 .statement{font-family:var(--serif);font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1.22;max-width:1040px;margin:0 auto;text-align:center;color:var(--ink)}
@@ -945,11 +945,11 @@ body.lock{overflow:hidden}
 @media (max-width:760px){.nav-row .wrap{height:82px}.brand__tag{font-size:.74rem;margin-top:4px}}
 /* ===== Full-image page heroes (About, Packages) ===== */
 .phero--full{min-height:0;aspect-ratio:16/9;max-height:none}
-.phero--full > img{animation:none;transform:none;object-fit:cover;object-position:center}
+.phero--full img{animation:none;transform:none;object-fit:cover;object-position:center}
 .phero--full .wrap{padding-top:40px}
 @media (max-width:860px){
 .phero--full{display:block;aspect-ratio:auto;background:var(--ink)}
-.phero--full > img{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:16/9}
+.phero--full img{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:16/9}
 .phero--full .hero__shade{display:none}
 .phero--full .wrap{padding-top:28px;padding-bottom:40px}
 .phero--full .wrap > div:last-child{background:rgba(255,255,255,.06);backdrop-filter:none}
@@ -1501,7 +1501,7 @@ h2{font-size:clamp(1.75rem,3vw,2.75rem);line-height:1.12}
   .phero--full{aspect-ratio:auto;height:clamp(440px,38vw,580px);min-height:0}
   .phero--full .wrap{padding-top:96px;padding-bottom:clamp(36px,4vw,56px)}
 }
-@media (min-width:861px){.phero--about > img{object-position:50% 22%}}
+@media (min-width:861px){.phero--about img{object-position:50% 22%}}
 @media (min-width:861px){.phero--full{height:max(360px,min(38vw,560px,calc(100svh - 220px)))}}
 
 /* ===== Desktop page-top banner: readable text over the photo ===== */
@@ -1517,7 +1517,7 @@ h2{font-size:clamp(1.75rem,3vw,2.75rem);line-height:1.12}
 /* ===== Desktop page-top banner (client request): shorter than a full screen so the page below
    peeks in, but tall enough that the 16:9 photos are not over-cropped (photo ends at ~85% of the
    screen, the ~136px logo/menu bar included). Mobile is not affected. ===== */
-@media (min-width:861px){.phero--full{height:max(420px,min(calc(85svh - 136px),56.25vw))}.phero--about > img{object-position:50% 22%}}
+@media (min-width:861px){.phero--full{height:max(420px,min(calc(85svh - 136px),56.25vw))}.phero--about img{object-position:50% 22%}}
 
 /* lazy photos: never print the alt text over the blurred preview */
 img[loading=lazy]{color:transparent}
@@ -1577,28 +1577,28 @@ img[loading=lazy]{color:transparent}
 /* ===== About Us banner (desktop): client's aerial beach photo, framed on the two whole umbrellas
    and the palm, with a lighter shade so the sand and lagoon keep their colour ===== */
 @media (min-width:861px){
-  .phero--about > img{object-position:50% 22%}
+  .phero--about img{object-position:50% 22%}
   .phero--about .hero__shade{background:linear-gradient(180deg,rgba(6,22,28,.12) 0%,rgba(6,22,28,0) 22%,rgba(6,22,28,0) 50%,rgba(6,22,28,.55) 100%),linear-gradient(90deg,rgba(6,22,28,.38) 0%,rgba(6,22,28,.12) 42%,rgba(6,22,28,0) 62%)}
 }
 
 /* ===== Thoddoo banner (desktop): client's palm-path photo. Path and cyclist framed in the upper half,
    clear of the title and the info box; a soft dark band at the bottom keeps the text calm and readable ===== */
 @media (min-width:861px){
-  .phero--thoddoo > img{object-position:50% 50%}
+  .phero--thoddoo img{object-position:50% 50%}
   .phero--thoddoo .hero__shade{background:linear-gradient(180deg,rgba(6,22,28,.1) 0%,rgba(6,22,28,0) 18%,rgba(6,22,28,0) 48%,rgba(6,22,28,.42) 72%,rgba(6,22,28,.78) 100%),linear-gradient(90deg,rgba(6,22,28,.34) 0%,rgba(6,22,28,.1) 45%,rgba(6,22,28,0) 65%)}
 }
 
 /* ===== Experiences banner (desktop): client's clear-kayak photo, light shade so the lagoon stays bright ===== */
 @media (min-width:861px){
-  .phero--experiences > img{object-position:50% 50%}
+  .phero--experiences img{object-position:50% 50%}
   .phero--experiences .hero__shade{background:linear-gradient(180deg,rgba(6,22,28,.1) 0%,rgba(6,22,28,0) 18%,rgba(6,22,28,0) 50%,rgba(6,22,28,.38) 74%,rgba(6,22,28,.72) 100%),linear-gradient(90deg,rgba(6,22,28,.32) 0%,rgba(6,22,28,.1) 45%,rgba(6,22,28,0) 65%)}
 }
 
 /* ===== Desktop page-top banners: framing so each photo keeps its best part in the shorter banner ===== */
 @media (min-width:861px){
-  .phero--about > img{object-position:50% 36%}          /* both umbrellas and the leaning palm */
-  .phero--guesthouses > img{object-position:50% 30%}    /* room photo widened slightly: lamp, windows and bed all in view */
-  .phero--contact > img{object-position:50% 86%}        /* the couple walking on the sandbank */
+  .phero--about img{object-position:50% 36%}          /* both umbrellas and the leaning palm */
+  .phero--guesthouses img{object-position:50% 30%}    /* room photo widened slightly: lamp, windows and bed all in view */
+  .phero--contact img{object-position:50% 86%}        /* the couple walking on the sandbank */
   .phero--guesthouses .hero__shade,.phero--contact .hero__shade{background:linear-gradient(180deg,rgba(6,22,28,.1) 0%,rgba(6,22,28,0) 22%,rgba(6,22,28,.1) 46%,rgba(6,22,28,.72) 100%),linear-gradient(90deg,rgba(6,22,28,.55) 0%,rgba(6,22,28,.25) 42%,rgba(6,22,28,0) 66%)}
 }
 
@@ -1618,8 +1618,11 @@ img[loading=lazy]{color:transparent}
    little inside the same 16:9 frame so its subject sits nicely. The section's overflow:hidden clips
    the top; Thoddoo also clips its bottom so the path stays centred. ===== */
 @media (max-width:860px){
-  .phero--full.phero--about > img{transform:scale(1.14);transform-origin:50% 100%}         /* drop the half-cut umbrella at the top */
-  .phero--full.phero--thoddoo > img{transform:scale(1.22);transform-origin:46% 58%;-webkit-clip-path:inset(0 0 7.6% 0);clip-path:inset(0 0 7.6% 0)} /* path and cyclist centred */
-  .phero--full.phero--experiences > img{transform:scale(1.3);transform-origin:50% 50%;-webkit-clip-path:inset(0 0 11.5% 0);clip-path:inset(0 0 11.5% 0)} /* kayak larger and in the middle */
-  .phero--full.phero--contact > img{transform:scale(1.25);transform-origin:52% 100%}       /* less sky, the couple clearly visible */
+  .phero--full.phero--about img{transform:scale(1.14);transform-origin:50% 100%}         /* drop the half-cut umbrella at the top */
+  .phero--full.phero--thoddoo img{transform:scale(1.22);transform-origin:46% 58%;-webkit-clip-path:inset(0 0 7.6% 0);clip-path:inset(0 0 7.6% 0)} /* path and cyclist centred */
+  .phero--full.phero--experiences img{transform:scale(1.3);transform-origin:50% 50%;-webkit-clip-path:inset(0 0 11.5% 0);clip-path:inset(0 0 11.5% 0)} /* kayak larger and in the middle */
+  .phero--full.phero--contact img{transform:scale(1.25);transform-origin:52% 100%}       /* less sky, the couple clearly visible */
 }
+
+/* page-top photo may be wrapped in <picture> (desktop wide version); the wrapper takes no space */
+.phero > picture{display:contents}
