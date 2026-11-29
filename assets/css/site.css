@@ -1596,7 +1596,7 @@ img[loading=lazy]{color:transparent}
 
 /* ===== Desktop page-top banners: framing so each photo keeps its best part in the shorter banner ===== */
 @media (min-width:861px){
-  .phero--about img{object-position:50% 100%}         /* wider photo: no half-cut umbrella at the top edge, all others whole */
+  .phero--about img{object-position:50% 50%}          /* wide photo framed on the three whole umbrellas, top to bottom */
   .phero--guesthouses img{object-position:50% 30%}    /* room photo widened slightly: lamp, windows and bed all in view */
   .phero--contact img{object-position:50% 86%}        /* the couple walking on the sandbank */
   .phero--guesthouses .hero__shade,.phero--contact .hero__shade{background:linear-gradient(180deg,rgba(6,22,28,.1) 0%,rgba(6,22,28,0) 22%,rgba(6,22,28,.1) 46%,rgba(6,22,28,.72) 100%),linear-gradient(90deg,rgba(6,22,28,.55) 0%,rgba(6,22,28,.25) 42%,rgba(6,22,28,0) 66%)}
