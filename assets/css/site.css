@@ -1573,3 +1573,15 @@ img[loading=lazy]{color:transparent}
 .f-media--us .a img{object-position:50% 50%}
 .f-media--us .b{width:31%;right:-8%;bottom:-34px}
 @media (max-width:760px){.f-media--us .a{aspect-ratio:1283/1330}.f-media--us .b{width:29%;right:-10px;bottom:-22px;border-width:6px}}
+
+/* ===== Mobile: taller page-top photos, main subject centred ===== */
+@media (max-width:860px){
+  .phero--full > img{aspect-ratio:auto;height:min(100vw,72svh);object-fit:cover;object-position:50% 50%}
+  .phero--about > img{object-position:92% 50%}
+  .phero--packages > img{object-position:72% 50%}
+  .phero--experiences > img{object-position:43% 50%}
+  .phero--thoddoo > img{object-position:8% 50%}
+  .phero--guesthouses > img{object-position:40% 50%}
+  .phero--faq > img{object-position:55% 50%}
+  .phero--contact > img{object-position:57% 50%}
+}
